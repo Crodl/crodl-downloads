@@ -6,9 +6,9 @@ Official installers and release notes for Crodl Quant. This repository distribut
 
 **Supported:** Apple Silicon (arm64), macOS 14 or newer.
 
-[Download Crodl Quant for Mac](https://github.com/Crodl/crodl-downloads/releases/download/v1.5.0-beta.2557.10.33/Crodl-Quant-1.5.0-20270101T103313Z-arm64.zip)
+[Download Crodl Quant for Mac](https://github.com/Crodl/crodl-downloads/releases/download/v1.5.0-beta.2557.11.49/Crodl-Quant-1.5.0-20270101T114952Z-arm64.zip)
 
-[Release notes and checksums](https://github.com/Crodl/crodl-downloads/releases/tag/v1.5.0-beta.2557.10.33) · [All releases](https://github.com/Crodl/crodl-downloads/releases)
+[Release notes and checksums](https://github.com/Crodl/crodl-downloads/releases/tag/v1.5.0-beta.2557.11.49) · [All releases](https://github.com/Crodl/crodl-downloads/releases)
 
 1. Download and extract the ZIP.
 2. Move **Crodl Quant.app** to **Applications** before opening it.
